@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skinis Cares — Skin, Hair, Slimming &amp; Laser Treatments | Salem</title>
+  <meta name="description" content="Explore Skinis' comprehensive treatments — skin care, hair restoration, slimming, and laser therapies in Salem, Tamil Nadu." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo/skinis.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Skinis" class="navbar-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Skinis</span>
+        <span class="nav-brand-tagline">Advanced Hair, Skin &amp; Slimming Clinic</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" data-page="index.html">Skinis</a></li>
+      <li class="dropdown"><a href="cares.html" data-page="cares.html" class="active">Cares <span>▾</span></a>
+        <div class="dropdown-menu">
+          <a href="#skin">✨ Skin Treatments</a>
+          <a href="#hair">💆 Hair Treatments</a>
+          <a href="#laser">⚡ Laser Treatments</a>
+          <a href="#slimming">🌿 Slimming Treatments</a>
+        </div>
+      </li>
+      <li><a href="journey.html" data-page="journey.html">Journey</a></li>
+      <li><a href="experts.html" data-page="experts.html">Our Experts</a></li>
+      <li><a href="blogs.html" data-page="blogs.html">Blogs</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-search-btn" aria-label="Search"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></button>
+      <a href="appointment.html" class="btn-appointment">Make An Appointment</a>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Skinis Home</a>
+    <a href="#" id="mobileCaresDropdown">💆 Cares ▾</a>
+    <div id="mobileSubLinks" class="mobile-sub-links" style="display:none;flex-direction:column;gap:2px;">
+      <a href="#skin">  ✨ Skin</a><a href="#hair">  💆 Hair</a><a href="#laser">  ⚡ Laser</a><a href="#slimming">  🌿 Slimming</a>
+    </div>
+    <a href="journey.html">🌸 Journey</a><a href="experts.html">👩‍⚕️ Our Experts</a><a href="blogs.html">📝 Blogs</a>
+    <a href="appointment.html" class="mobile-cta">Make An Appointment</a>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1400&q=80');"></div>
+  <div class="page-hero-inner">
+    <div class="page-hero-label">SKINIS CARES</div>
+    <h1 class="page-hero-title">Where Science<br><em style="font-style:italic;opacity:0.85;">Meets Care</em></h1>
+    <p class="page-hero-sub">One destination for all your aesthetic and wellness needs in Salem.</p>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="cares-intro">
+  <div class="cares-intro-inner">
+    <div class="cares-intro-img reveal-left">
+      <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=700&q=90&auto=format&fit=crop" alt="Skinis clinic treatment" />
+    </div>
+    <div class="reveal-right">
+      <span class="section-label">SKINIS CARES</span>
+      <h2 class="section-title">One Destination for All Your<br><em>Aesthetic &amp; Wellness Needs</em></h2>
+      <p style="font-size:1rem;color:var(--text-mid);line-height:1.8;margin-top:18px;">From flawless skin to confident smiles — everything you need to feel your best, perfected under one roof.</p>
+      <p style="font-size:1rem;color:var(--text-mid);line-height:1.8;margin-top:14px;">Our team of expert doctors, therapists, and cosmetologists bring together the best of science, technology, and care to create visible, lasting transformations.</p>
+      <a href="appointment.html" class="btn-crimson" style="margin-top:28px;">Book Free Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+   SKIN TREATMENTS
+═══════════════════════════════════════ -->
+<section class="cares-treatment-section" id="skin">
+  <div class="cares-treatment-inner">
+    <div class="reveal">
+      <span class="section-label">SKIN CARE</span>
+      <h2 class="section-title">✨ Skin <em>Treatments</em></h2>
+      <p class="section-sub">Glow from within with medically advanced skin therapies crafted for every skin type.</p>
+    </div>
+
+    <div class="treatment-cards-grid">
+
+      <!-- 1. Acne -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="images/treatments/acne-treatment.jpg"
+            onerror="this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&q=90&auto=format&fit=crop'"
+            alt="Acne & Acne Scar Treatment" />
+          <div class="tc-icon-badge">🌟</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Acne &amp; Acne Scar Treatment</div>
+          <p class="treatment-card-desc">Advanced peels and laser resurfacing to clear breakouts and reduce stubborn acne scars permanently.</p>
+        </div>
+      </div>
+
+      <!-- 2. Pigmentation -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600&q=90&auto=format&fit=crop"
+            alt="Pigmentation & Dark Spots Treatment" />
+          <div class="tc-icon-badge">🌙</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Pigmentation &amp; Dark Spots</div>
+          <p class="treatment-card-desc">Targeted treatments to even skin tone and fade hyperpigmentation safely and effectively.</p>
+        </div>
+      </div>
+
+      <!-- 3. HydraFacial -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="images/treatments/hydrafacial.jpg"
+            onerror="this.src='https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=90&auto=format&fit=crop'"
+            alt="HydraFacial Treatment" />
+          <div class="tc-icon-badge">💧</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">HydraFacial</div>
+          <p class="treatment-card-desc">Multi-step treatment that cleanses, exfoliates, extracts, and hydrates for a radiant glow.</p>
+        </div>
+      </div>
+
+      <!-- 4. Skin Brightening -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=90&auto=format&fit=crop"
+            alt="Skin Brightening Glutathione Treatment" />
+          <div class="tc-icon-badge">✨</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Skin Brightening</div>
+          <p class="treatment-card-desc">Glutathione IV therapy and topical protocols for luminous, even-toned, glass skin.</p>
+        </div>
+      </div>
+
+      <!-- 5. Anti-Ageing -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=90&auto=format&fit=crop"
+            alt="Anti-Ageing Treatment" />
+          <div class="tc-icon-badge">🧬</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Anti-Ageing Treatments</div>
+          <p class="treatment-card-desc">Collagen boosters, dermal fillers, and skin-tightening to restore youthful radiance.</p>
+        </div>
+      </div>
+
+      <!-- 6. Chemical Peels -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?w=600&q=90&auto=format&fit=crop"
+            alt="Chemical Peels Treatment" />
+          <div class="tc-icon-badge">🍃</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Chemical Peels</div>
+          <p class="treatment-card-desc">Customized acid peels targeting dullness, uneven texture, scarring, and sun damage.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+   HAIR TREATMENTS
+═══════════════════════════════════════ -->
+<section class="cares-treatment-section" id="hair">
+  <div class="cares-treatment-inner">
+    <div class="reveal">
+      <span class="section-label">HAIR CARE</span>
+      <h2 class="section-title">💆 Hair <em>Treatments</em></h2>
+      <p class="section-sub">Restore strength, volume, and vitality with our advanced scalp and hair restoration therapies.</p>
+    </div>
+
+    <div class="treatment-cards-grid">
+
+      <!-- 1. PRP -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1559599101-f09722fb4948?w=600&q=90&auto=format&fit=crop"
+            alt="PRP Hair Therapy" />
+          <div class="tc-icon-badge">💉</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">PRP Hair Therapy</div>
+          <p class="treatment-card-desc">Platelet-Rich Plasma injections to stimulate dormant follicles and improve hair density naturally.</p>
+        </div>
+      </div>
+
+      <!-- 2. Mesotherapy -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=90&auto=format&fit=crop"
+            alt="Mesotherapy for Hair" />
+          <div class="tc-icon-badge">🔬</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Mesotherapy for Hair</div>
+          <p class="treatment-card-desc">Micro-injections of vitamins and growth factors directly into the scalp to halt hair loss.</p>
+        </div>
+      </div>
+
+      <!-- 3. Scalp Rejuvenation -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=600&q=90&auto=format&fit=crop"
+            alt="Scalp Rejuvenation Treatment" />
+          <div class="tc-icon-badge">🌱</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Scalp Rejuvenation</div>
+          <p class="treatment-card-desc">Deep-cleansing treatments to reduce dandruff, control sebum, and nourish hair at root level.</p>
+        </div>
+      </div>
+
+      <!-- 4. LLLT -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1614121831783-5cbb9c89c12c?w=600&q=90&auto=format&fit=crop"
+            alt="Low-Level Laser Therapy for Hair" />
+          <div class="tc-icon-badge">⚡</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Low-Level Laser Therapy</div>
+          <p class="treatment-card-desc">FDA-cleared LLLT devices to stimulate follicles and reverse pattern baldness safely and painlessly.</p>
+        </div>
+      </div>
+
+      <!-- 5. Hair Fall Control -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1574804842849-50e9ab68d8b6?w=600&q=90&auto=format&fit=crop"
+            alt="Hair Fall Control Treatment" />
+          <div class="tc-icon-badge">🦱</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Hair Fall Control</div>
+          <p class="treatment-card-desc">Comprehensive programs combining topical treatments and clinic therapies for lasting, visible results.</p>
+        </div>
+      </div>
+
+      <!-- 6. Hair Regrowth -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1590004953392-5aba2e72269a?w=600&q=90&auto=format&fit=crop"
+            alt="Hair Regrowth Treatment Programme" />
+          <div class="tc-icon-badge">🧴</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Hair Regrowth Programme</div>
+          <p class="treatment-card-desc">Structured multi-session regrowth plans personalized to your hair loss pattern and density goals.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+   SLIMMING TREATMENTS
+═══════════════════════════════════════ -->
+<section class="cares-treatment-section" id="slimming">
+  <div class="cares-treatment-inner">
+    <div class="reveal">
+      <span class="section-label">BODY CARE</span>
+      <h2 class="section-title">🌿 Slimming &amp; Body <em>Contouring</em></h2>
+      <p class="section-sub">Reshape and redefine your body with safe, result-driven non-invasive technologies.</p>
+    </div>
+
+    <div class="treatment-cards-grid">
+
+      <!-- 1. Inch Loss -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=90&auto=format&fit=crop"
+            alt="Inch Loss Program" />
+          <div class="tc-icon-badge">🔥</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Inch Loss Program</div>
+          <p class="treatment-card-desc">Body-wrapping, cavitation, and RF treatments to reduce inches from stubborn areas fast.</p>
+        </div>
+      </div>
+
+      <!-- 2. Cavitation & RF -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=90&auto=format&fit=crop"
+            alt="Cavitation & RF Therapy" />
+          <div class="tc-icon-badge">💫</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Cavitation &amp; RF Therapy</div>
+          <p class="treatment-card-desc">Ultrasound cavitation breaks fat cells while radiofrequency firms and tightens the skin.</p>
+        </div>
+      </div>
+
+      <!-- 3. Body Contouring -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1607962837359-5e7e89f86776?w=600&q=90&auto=format&fit=crop"
+            alt="Body Contouring Treatment" />
+          <div class="tc-icon-badge">🎯</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Body Contouring</div>
+          <p class="treatment-card-desc">Non-invasive sculpting to define abs, slim thighs, and enhance body contours beautifully.</p>
+        </div>
+      </div>
+
+      <!-- 4. Cryolipolysis -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1523357751820-0a49d8f35f6e?w=600&q=90&auto=format&fit=crop"
+            alt="Cryolipolysis Fat Freezing" />
+          <div class="tc-icon-badge">❄️</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Cryolipolysis (Fat Freezing)</div>
+          <p class="treatment-card-desc">FDA-approved fat-freezing that eliminates stubborn fat cells permanently without surgery.</p>
+        </div>
+      </div>
+
+      <!-- 5. EMS -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&q=90&auto=format&fit=crop"
+            alt="EMS Muscle Toning Treatment" />
+          <div class="tc-icon-badge">⚡</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">EMS Muscle Toning</div>
+          <p class="treatment-card-desc">Electrical muscle stimulation for targeted toning and strengthening of core and body muscles.</p>
+        </div>
+      </div>
+
+      <!-- 6. Lymphatic Drainage -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=90&auto=format&fit=crop"
+            alt="Lymphatic Drainage Massage" />
+          <div class="tc-icon-badge">🌊</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Lymphatic Drainage</div>
+          <p class="treatment-card-desc">Manual and pressure therapy to reduce water retention and enhance circulation for a slimmer look.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+   LASER TREATMENTS
+═══════════════════════════════════════ -->
+<section class="cares-treatment-section" id="laser">
+  <div class="cares-treatment-inner">
+    <div class="reveal">
+      <span class="section-label">LASER CARE</span>
+      <h2 class="section-title">⚡ Laser <em>Treatments</em></h2>
+      <p class="section-sub">Precision laser treatments delivering flawless results with minimal to zero downtime.</p>
+    </div>
+
+    <div class="treatment-cards-grid">
+
+      <!-- 1. Laser Hair Removal -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1616391182219-e080b4d1043a?w=600&q=90&auto=format&fit=crop"
+            alt="Laser Hair Removal Treatment" />
+          <div class="tc-icon-badge">🌹</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Laser Hair Removal</div>
+          <p class="treatment-card-desc">Permanent hair reduction using advanced diode laser safe for all Indian skin tones.</p>
+        </div>
+      </div>
+
+      <!-- 2. Q-Switch -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=90&auto=format&fit=crop"
+            alt="Q-Switch Laser Treatment" />
+          <div class="tc-icon-badge">🔆</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Q-Switch Laser</div>
+          <p class="treatment-card-desc">Targets pigment, tattoo removal, and deep skin brightening with pinpoint precision energy.</p>
+        </div>
+      </div>
+
+      <!-- 3. CO2 Fractional -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1612599316791-451087c7fe15?w=600&q=90&auto=format&fit=crop"
+            alt="CO2 Fractional Laser Resurfacing" />
+          <div class="tc-icon-badge">✨</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">CO2 Fractional Laser</div>
+          <p class="treatment-card-desc">Resurfacing for scars, wrinkles, open pores, and full skin rejuvenation with dramatic results.</p>
+        </div>
+      </div>
+
+      <!-- 4. Laser Toning -->
+      <div class="treatment-card reveal delay-1">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=600&q=90&auto=format&fit=crop"
+            alt="Laser Toning Skin Treatment" />
+          <div class="tc-icon-badge">🎯</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Laser Toning</div>
+          <p class="treatment-card-desc">Low-fluence Q-switch toning for skin brightening, pore reduction, and long-lasting glow improvement.</p>
+        </div>
+      </div>
+
+      <!-- 5. Vascular Laser -->
+      <div class="treatment-card reveal delay-2">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=90&auto=format&fit=crop"
+            alt="Vascular Laser Treatment" />
+          <div class="tc-icon-badge">🌊</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Vascular Laser</div>
+          <p class="treatment-card-desc">Targets blood vessels, rosacea, spider veins, and redness with medical-grade pinpoint accuracy.</p>
+        </div>
+      </div>
+
+      <!-- 6. Nd:YAG -->
+      <div class="treatment-card reveal delay-3">
+        <div class="tc-img-wrap">
+          <img class="tc-img"
+            src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=600&q=90&auto=format&fit=crop"
+            alt="Nd:YAG Laser Treatment" />
+          <div class="tc-icon-badge">🔬</div>
+        </div>
+        <div class="tc-body">
+          <div class="treatment-card-name">Nd:YAG Laser</div>
+          <p class="treatment-card-desc">Versatile laser for deep tissue treatments, hair removal on dark skin, and vascular concerns.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <div class="cta-banner-bg" style="background-image:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1400&q=80');"></div>
+  <div class="cta-banner-overlay"></div>
+  <div class="cta-inner">
+    <div class="cta-glass-card reveal">
+      <span class="section-label">START TODAY</span>
+      <h2 class="section-title">Your Radiance Journey Begins Here</h2>
+      <p>Book a free consultation and let our experts craft the perfect plan for your unique goals.</p>
+      <a href="appointment.html" class="btn-white">Book Free Consultation →</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <h2 class="footer-glow-title">Embrace Your Natural Glow</h2>
+      <p class="footer-glow-sub">Our goal is simple — to help you look radiant, feel confident, and love the person in the mirror.</p>
+      <form class="footer-newsletter" onsubmit="event.preventDefault();this.querySelector('input').value='';alert('Thank you!');">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit">→</button>
+      </form>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/skinnis_salem?igsh=MWkydXQxbGRudjNiMQ==" target="_blank" class="social-icon" aria-label="Instagram">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="#" class="social-icon" aria-label="Facebook">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="#" class="social-icon" aria-label="YouTube">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <div class="footer-col">
+      <img class="footer-logo-img" src="images/logo/skinis.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Skinis"/>
+      <div class="footer-clinic-name">Skinis</div>
+      <div class="footer-clinic-sub">Advanced Hair, Skin &amp; Slimming Clinic<br>Salem, Tamil Nadu, India</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">🔒 Privacy Policy</a>
+        <a href="journey.html" class="footer-link">ℹ️ About</a>
+        <a href="cares.html" class="footer-link">💆 Services</a>
+        <a href="#" class="footer-link">🤝 Franchising</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact Us</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📧</span>skinisclinic@gmail.com</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">🕐</span>7.00 AM – 8.00 PM | Open All Days</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📞</span>7449188877 / 7449288877</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📍</span>Salem, Tamil Nadu, India</div>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© 2026 Skinis Clinic. All rights reserved. Made with ❤️ in Salem, Tamil Nadu.</p></div>
+</footer>
+
+<a href="https://wa.me/917449188877" target="_blank" rel="noopener" class="whatsapp-float" title="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>

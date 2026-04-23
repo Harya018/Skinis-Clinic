@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skinis — Where Science Meets Beauty | Skin, Hair &amp; Slimming Clinic, Salem</title>
+  <meta name="description" content="Skinis is Salem's premier skin, hair, and slimming clinic. Expert doctors, FDA-approved treatments, and personalized care. Book your free consultation today." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ════ NAVBAR ════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-brand">
+      <img src="images/logo/skinis.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Skinis" class="navbar-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-name">Skinis</span>
+        <span class="nav-brand-tagline">Advanced Hair, Skin &amp; Slimming Clinic</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" data-page="index.html" class="active">Skinis</a></li>
+      <li class="dropdown">
+        <a href="cares.html" data-page="cares.html">Cares <span>▾</span></a>
+        <div class="dropdown-menu">
+          <a href="cares.html#skin">✨ Skin Treatments</a>
+          <a href="cares.html#hair">💆 Hair Treatments</a>
+          <a href="cares.html#laser">⚡ Laser Treatments</a>
+          <a href="cares.html#slimming">🌿 Slimming Treatments</a>
+        </div>
+      </li>
+      <li><a href="journey.html" data-page="journey.html">Journey</a></li>
+      <li><a href="experts.html" data-page="experts.html">Our Experts</a></li>
+      <li><a href="blogs.html" data-page="blogs.html">Blogs</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-search-btn" aria-label="Search">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <a href="appointment.html" class="btn-appointment">Make An Appointment</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">🏠 Skinis Home</a>
+    <a href="#" id="mobileCaresDropdown">💆 Cares ▾</a>
+    <div id="mobileSubLinks" class="mobile-sub-links" style="display:none;flex-direction:column;gap:2px;">
+      <a href="cares.html#skin">  ✨ Skin Treatments</a>
+      <a href="cares.html#hair">  💆 Hair Treatments</a>
+      <a href="cares.html#laser">  ⚡ Laser Treatments</a>
+      <a href="cares.html#slimming">  🌿 Slimming Treatments</a>
+    </div>
+    <a href="journey.html">🌸 Journey</a>
+    <a href="experts.html">👩‍⚕️ Our Experts</a>
+    <a href="blogs.html">📝 Blogs</a>
+    <a href="appointment.html" class="mobile-cta">Make An Appointment</a>
+  </div>
+</nav>
+
+<!-- ════ HERO ════ -->
+<section class="hero-section">
+  <div class="hero-image-col">
+    <div class="hero-img-glow"></div>
+    <img
+      src="images/home/home-hero-model.jpg"
+      onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800'"
+      alt="Skinis Clinic Salem - Skin Treatment"
+      class="hero-model-img hero-stagger"
+      loading="eager"
+    />
+  </div>
+  <div class="hero-content-col">
+    <div class="hero-label hero-stagger" style="animation-delay:0s;">
+      <span class="hero-label-dot"></span>WELCOME TO SKINIS
+    </div>
+    <h1 class="hero-title hero-stagger" style="animation-delay:0.2s;">
+      Become The
+      <em>Best Version</em>
+      Of Yourself
+    </h1>
+    <p class="hero-body hero-stagger" style="animation-delay:0.4s;">
+      We get it — choosing a clinic for your face or body isn't a small decision. You want someone who listens, understands, and gives you results that feel natural. <strong>Skinis</strong> for You.
+    </p>
+    <div class="trust-badges hero-stagger" style="animation-delay:0.6s;">
+      <span class="trust-badge"><span class="chk">✔</span> Expert Doctors</span>
+      <span class="trust-badge"><span class="chk">✔</span> FDA Approved Treatments</span>
+      <span class="trust-badge"><span class="chk">✔</span> Proven Results</span>
+    </div>
+    <div class="hero-actions hero-stagger" style="animation-delay:0.8s;">
+      <a href="cares.html" class="btn-crimson">Discover More</a>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button class="play-btn" aria-label="Watch our story">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <span class="play-label">Our Story</span>
+      </div>
+    </div>
+    <div class="patient-stat-card hero-stagger" style="animation-delay:1s;">
+      <div class="avatar-stack">
+        <img class="avatar-img" src="https://ui-avatars.com/api/?name=Priya&background=8B0033&color=fff&size=40" alt="Patient" />
+        <img class="avatar-img" src="https://ui-avatars.com/api/?name=Ravi&background=a0003c&color=fff&size=40" alt="Patient" />
+        <img class="avatar-img" src="https://ui-avatars.com/api/?name=Kavya&background=6a0027&color=fff&size=40" alt="Patient" />
+        <img class="avatar-img" src="https://ui-avatars.com/api/?name=+&background=fce8ef&color=8B0033&size=40" alt="More patients" />
+      </div>
+      <div class="stat-card-text">
+        <div class="stat-card-num"><span data-target="25" data-suffix="K+">0</span></div>
+        <div class="stat-card-lbl">Satisfied Patients</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ ABOUT ════ -->
+<section class="about-section">
+  <div class="about-inner">
+    <div class="about-images reveal-left">
+      <img class="about-img-main"
+        src="images/home/home-about-doctor-facial.jpg"
+        onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600'"
+        alt="Skinis doctor performing facial treatment" loading="lazy" />
+      <img class="about-img-secondary"
+        src="images/home/home-about-laser-device.jpg"
+        onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80'"
+        alt="Skinis advanced laser treatment device"
+        loading="lazy"
+        style="width:52%;height:50%;position:absolute;bottom:0;right:0;object-fit:cover;border-radius:16px;box-shadow:var(--shadow-soft);transform:rotate(2deg);border:5px solid var(--cream);" />
+      <div class="about-exp-badge">
+        <div class="about-exp-num">25+</div>
+        <div class="about-exp-lbl">Yrs Expertise</div>
+      </div>
+    </div>
+    <div class="reveal-right">
+      <span class="section-label">ABOUT US</span>
+      <h2 class="section-title">Your Beauty Deserves More Than a<br><em>Routine Treatment</em></h2>
+      <p style="font-size:1rem;color:var(--text-mid);line-height:1.8;margin-top:18px;max-width:480px;">
+        At <strong>Skinis</strong>, we believe that <strong>self-care is not vanity</strong> — it's <strong>self-respect</strong>. Whether you're struggling with <strong>hair fall</strong>, <strong>dull skin</strong>, <strong>stubborn fat</strong>, or just want to look your best, our team of <strong>specialists</strong> craft customized treatment plans to suit your unique goals. We combine medical expertise, aesthetic artistry, and a deep understanding of your needs.
+      </p>
+      <p style="font-size:0.9rem;color:var(--text-light);margin-top:12px;">Our specialists bring <strong>25+ years of combined expertise</strong> in aesthetic medicine.</p>
+      <a href="journey.html" class="btn-crimson" style="margin-top:28px;display:inline-flex;">Learn More →</a>
+      <div class="about-stats">
+        <div class="about-stat reveal delay-1">
+          <span class="about-stat-num"><span data-target="25" data-suffix="+">0</span></span>
+          <span class="about-stat-lbl">Years Specialist Experience</span>
+        </div>
+        <div class="about-stat reveal delay-2">
+          <span class="about-stat-num"><span data-target="100" data-suffix="+">0</span></span>
+          <span class="about-stat-lbl">Expert Treatments</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ WHY CHOOSE US ════ -->
+<section class="why-section">
+  <div class="why-inner">
+    <div class="why-heading reveal">
+      <span class="section-label">WHY CHOOSE US</span>
+      <h2 class="section-title">Committed to Your<br><em>Skin &amp; Hair</em></h2>
+    </div>
+    <div class="why-layout">
+      <div class="why-col">
+        <div class="feature-box reveal-left delay-1">
+          <div class="feature-icon-wrap">🎯</div>
+          <div class="feature-name">Personalized Treatments</div>
+          <p class="feature-desc">Every plan is crafted specifically for your skin type, goals, and lifestyle.</p>
+        </div>
+        <div class="feature-box reveal-left delay-2">
+          <div class="feature-icon-wrap">👩‍⚕️</div>
+          <div class="feature-name">Expert Therapists</div>
+          <p class="feature-desc">Certified doctors and therapists with years of specialized expertise.</p>
+        </div>
+        <div class="feature-box reveal-left delay-3">
+          <div class="feature-icon-wrap">🌿</div>
+          <div class="feature-name">Trusted Products</div>
+          <p class="feature-desc">FDA-approved products safe for all skin types including sensitive skin.</p>
+        </div>
+      </div>
+      <div class="why-center-img-wrap reveal">
+        <img
+          src="images/home/home-whychooseus-three-women.jpg"
+          onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1607748862156-7c548e7e98f4?w=500'"
+          alt="Skinis happy patients with glowing skin" loading="lazy" />
+      </div>
+      <div class="why-col">
+        <div class="feature-box reveal-right delay-1">
+          <div class="feature-icon-wrap">⚡</div>
+          <div class="feature-name">Advanced Technology</div>
+          <p class="feature-desc">State-of-the-art laser and aesthetic equipment for precise results.</p>
+        </div>
+        <div class="feature-box reveal-right delay-2">
+          <div class="feature-icon-wrap">💆</div>
+          <div class="feature-name">Comfort &amp; Care</div>
+          <p class="feature-desc">From consultation to follow-up, your comfort is our highest priority.</p>
+        </div>
+        <div class="feature-box reveal-right delay-3">
+          <div class="feature-icon-wrap">✅</div>
+          <div class="feature-name">Proven Results</div>
+          <p class="feature-desc">25K+ happy patients with visible, lasting beauty transformations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SERVICES ════ -->
+<section class="services-section">
+  <div class="services-inner">
+    <div class="services-header reveal">
+      <span class="section-label">OUR SERVICES</span>
+      <h2 class="section-title">Transform How You Look<br><em>And How You Feel</em></h2>
+      <p class="section-sub">From <strong>skin</strong> glow-ups to <strong>body</strong> makeovers — <strong>Skinis</strong> For You.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <div class="service-img-wrap">
+          <img class="service-card-img"
+            src="images/home/home-services-skin-treatments.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=500'"
+            alt="Skin Treatments at Skinis Salem" loading="lazy" />
+          <span class="service-tag">Skin</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Skin Treatments</h3>
+          <p class="service-desc">Get that natural glow back. From acne to pigmentation — Skinis Cares for you.</p>
+          <a href="cares.html#skin" class="service-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-2">
+        <div class="service-img-wrap">
+          <img class="service-card-img"
+            src="images/home/home-services-slimming-treatments.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518611012118-696072aa579a?w=500'"
+            alt="Slimming Treatments at Skinis Salem" loading="lazy" />
+          <span class="service-tag">Slimming</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Slimming Treatments</h3>
+          <p class="service-desc">Shape your body with safe, result-driven body contouring and inch-loss programs.</p>
+          <a href="cares.html#slimming" class="service-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-img-wrap">
+          <img class="service-card-img"
+            src="images/home/home-services-hair-treatments.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559599101-f09722fb4948?w=500'"
+            alt="Hair Treatments at Skinis Salem" loading="lazy" />
+          <span class="service-tag">Hair</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Hair Treatments</h3>
+          <p class="service-desc">Experience advanced PRP, hair regrowth therapies, and scalp rejuvenation.</p>
+          <a href="cares.html#hair" class="service-link">Learn More →</a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-4">
+        <div class="service-img-wrap">
+          <img class="service-card-img"
+            src="images/home/home-services-laser-treatments.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1616391182219-e080b4d1043a?w=500'"
+            alt="Laser Treatments at Skinis Salem" loading="lazy" />
+          <span class="service-tag">Laser</span>
+        </div>
+        <div class="service-body">
+          <h3 class="service-title">Laser Treatments</h3>
+          <p class="service-desc">Precision laser treatments giving flawless results with zero downtime.</p>
+          <a href="cares.html#laser" class="service-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TREATMENTS GRID (9 cards) ════ -->
+<section class="treatments-section">
+  <div class="treatments-inner">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-label">ALL TREATMENTS</span>
+      <h2 class="section-title">Explore Our <em>Full Range</em></h2>
+      <p class="section-sub" style="margin:0 auto;max-width:540px;">Comprehensive aesthetic and medical treatments crafted for your unique skin, hair, and body goals.</p>
+    </div>
+    <div class="treatments-grid">
+
+      <div class="treatment-det-card reveal delay-1">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-acne-treatment.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400'"
+            alt="Acne Treatment" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Acne Treatment</div>
+          <p class="treatment-det-desc">Clear breakouts with our targeted acne protocols.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-2">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-pigmentation-removal.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400'"
+            alt="Pigmentation Removal" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Pigmentation Removal</div>
+          <p class="treatment-det-desc">Even your skin tone and fade dark spots permanently.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-3">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-anti-aging.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400'"
+            alt="Anti-Aging Treatment" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Anti-Aging</div>
+          <p class="treatment-det-desc">Reverse signs of aging with proven aesthetic medicine.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-1">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-prp-hair-therapy.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559599101-f09722fb4948?w=400'"
+            alt="PRP Hair Therapy" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">PRP Hair Therapy</div>
+          <p class="treatment-det-desc">Stimulate natural hair regrowth with platelet-rich plasma.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-2">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-hair-regrowth-therapy.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1614121831783-5cbb9c89c12c?w=400'"
+            alt="Hair Regrowth Therapy" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Hair Regrowth Therapy</div>
+          <p class="treatment-det-desc">Advanced mesotherapy to strengthen and restore hair.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-3">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-body-contouring.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400'"
+            alt="Body Contouring" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Body Contouring</div>
+          <p class="treatment-det-desc">Non-surgical inch loss with medical-grade technology.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-1">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-inch-loss-program.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1518611012118-696072aa579a?w=400'"
+            alt="Inch Loss Program" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Inch Loss Program</div>
+          <p class="treatment-det-desc">Targeted fat reduction for a sculpted silhouette.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-2">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-laser-hair-removal.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1616391182219-e080b4d1043a?w=400'"
+            alt="Laser Hair Removal" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Laser Hair Removal</div>
+          <p class="treatment-det-desc">Permanent silky-smooth skin with painless laser.</p>
+        </div>
+      </div>
+
+      <div class="treatment-det-card reveal delay-3">
+        <div class="treatment-det-img-wrap">
+          <img class="treatment-det-img"
+            src="images/home/home-treatments-skin-brightening.jpg"
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=400'"
+            alt="Skin Brightening" loading="lazy" />
+        </div>
+        <div class="treatment-det-body">
+          <div class="treatment-det-name">Skin Brightening</div>
+          <p class="treatment-det-desc">Glutathione and glow treatments for radiant skin.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════ CTA BANNER ════ -->
+<section class="cta-banner">
+  <div class="cta-banner-bg">
+    <img
+      src="images/home/home-cta-background.jpg"
+      onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200'"
+      alt="" loading="lazy"
+      style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.25;"
+    />
+  </div>
+  <div class="cta-banner-overlay"></div>
+  <div class="cta-inner">
+    <div class="cta-glass-card reveal">
+      <span class="section-label">GET STARTED</span>
+      <h2 class="section-title">Start your transformation<br>with expert care.</h2>
+      <p>It's time to stop thinking and start glowing. Schedule a consultation with our experts today.</p>
+      <a href="appointment.html" class="btn-white">Contact Us →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TESTIMONIALS ════ -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="testimonials-header reveal">
+      <span class="section-label">TESTIMONIALS</span>
+      <h2 class="section-title">What Our <em>Patients Say</em></h2>
+      <p class="section-sub">Nothing inspires us more than seeing our patients walk out with renewed confidence.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card featured reveal delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Absolutely thrilled with my experience at Skinis! The doctors and staff are incredibly knowledgeable and professional. I felt completely comfortable throughout my skin treatment. The results have been fantastic — exceeding my expectations!"</p>
+        <div class="testi-footer">
+          <img class="testi-avatar" src="https://ui-avatars.com/api/?name=T+Rupan&background=8B0033&color=fff&size=60" alt="T Rupan" />
+          <div><div class="testi-name">T Rupan</div><div class="testi-role">Client · Salem</div></div>
+        </div>
+        <div class="testi-quote">"</div>
+      </div>
+      <div class="testi-card reveal delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I've been undergoing Glutathione IV treatment at Skinis for a few weeks now. From the very first session, I felt comfortable and well cared for. The staff is warm, professional, and always ready to help."</p>
+        <div class="testi-footer">
+          <img class="testi-avatar" src="https://ui-avatars.com/api/?name=Barath&background=a0003c&color=fff&size=60" alt="Barath" />
+          <div><div class="testi-name">Barath</div><div class="testi-role">Client · Salem</div></div>
+        </div>
+        <div class="testi-quote">"</div>
+      </div>
+      <div class="testi-card reveal delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Five stars aren't enough for the team at Skinis! From the moment I walked in, the staff was warm, welcoming, and very attentive. My skin has never looked better!"</p>
+        <div class="testi-footer">
+          <img class="testi-avatar" src="https://ui-avatars.com/api/?name=Balapearl&background=6a0027&color=fff&size=60" alt="Balapearl" />
+          <div><div class="testi-name">Balapearl</div><div class="testi-role">Client · Salem</div></div>
+        </div>
+        <div class="testi-quote">"</div>
+      </div>
+      <div class="testi-card reveal delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Skinis truly offers the best slimming treatment! I felt comfortable and supported from day one. Visible results in just a few weeks. Highly recommended!"</p>
+        <div class="testi-footer">
+          <img class="testi-avatar" src="https://ui-avatars.com/api/?name=Muthu+Akamal&background=8B0033&color=fff&size=60" alt="Muthu Akamal" />
+          <div><div class="testi-name">Muthu Akamal</div><div class="testi-role">Client · Salem</div></div>
+        </div>
+        <div class="testi-quote">"</div>
+      </div>
+      <div class="testi-card reveal delay-3">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I visited Skinis for a facial and had a wonderful experience. The staff were polite, explained everything clearly, and the results were beyond my expectations!"</p>
+        <div class="testi-footer">
+          <img class="testi-avatar" src="https://ui-avatars.com/api/?name=Rebekha+Mahima&background=a0003c&color=fff&size=60" alt="Rebekha Mahima" />
+          <div><div class="testi-name">Rebekha Mahima</div><div class="testi-role">Client · Salem</div></div>
+        </div>
+        <div class="testi-quote">"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FAQ ════ -->
+<section class="faq-section">
+  <div class="faq-inner">
+    <div class="faq-heading reveal">
+      <span class="section-label">FAQ'S</span>
+      <h2 class="section-title">We've got the<br><em>answers you need</em></h2>
+    </div>
+    <div class="faq-item reveal delay-1"><div class="faq-question">What makes your skincare different from others? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Our approach combines expert care, safe technology, and personalized treatments to deliver lasting, natural results — tailored specifically for Indian skin types and concerns.</p></div></div>
+    <div class="faq-item reveal delay-2"><div class="faq-question">How do I know which treatment is right for my skin? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Our expert doctors assess your skin type, concerns, and goals to recommend the most suitable treatment plan — nothing generic, everything personalized just for you.</p></div></div>
+    <div class="faq-item reveal delay-3"><div class="faq-question">Are the procedures safe for sensitive skin? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes, all our procedures use FDA-approved products tested for all skin types including sensitive skin. Safety is our top priority at every single step.</p></div></div>
+    <div class="faq-item reveal delay-1"><div class="faq-question">How long does it take to see results? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Results vary by treatment, but most patients notice visible improvement within 2–4 sessions. Our doctors will give you a realistic, personalized timeline during consultation.</p></div></div>
+    <div class="faq-item reveal delay-2"><div class="faq-question">Do I need a consultation before starting treatment? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes — we recommend a free consultation. You can book online and we'll schedule at your convenience.</p></div></div>
+    <div class="faq-item reveal delay-3"><div class="faq-question">Is there any downtime after the procedures? <span class="faq-icon">+</span></div><div class="faq-answer"><p>Most of our treatments have zero to minimal downtime, so you can resume daily activities immediately.</p></div></div>
+  </div>
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <h2 class="footer-glow-title">Embrace Your Natural Glow</h2>
+      <p class="footer-glow-sub">Our goal is simple — to help you look radiant, feel confident, and love the person in the mirror.</p>
+      <form class="footer-newsletter" onsubmit="event.preventDefault();this.querySelector('input').value='';alert('Thank you for subscribing!');">
+        <input type="email" placeholder="Enter your email address" required />
+        <button type="submit" aria-label="Subscribe">→</button>
+      </form>
+    </div>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/skinnis_salem?igsh=MWkydXQxbGRudjNiMQ==" target="_blank" class="social-icon" aria-label="Instagram">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+      </a>
+      <a href="#" target="_blank" class="social-icon" aria-label="Facebook">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <a href="#" target="_blank" class="social-icon" aria-label="YouTube">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <div class="footer-col">
+      <img class="footer-logo-img" src="images/logo/skinis.jpg" onerror="this.onerror=null;this.style.display='none';" alt="Skinis" />
+      <div class="footer-clinic-name">Skinis</div>
+      <div class="footer-clinic-sub">Advanced Hair, Skin &amp; Slimming Clinic<br>Salem, Tamil Nadu, India</div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Quick Links</div>
+      <div class="footer-links">
+        <a href="#" class="footer-link">🔒 Privacy and Policy</a>
+        <a href="journey.html" class="footer-link">ℹ️ About</a>
+        <a href="cares.html" class="footer-link">💆 Services</a>
+        <a href="#" class="footer-link">🤝 Franchising Opportunities</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-col-title">Contact Us</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📧</span>skinisclinic@gmail.com</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">🕐</span>7.00 AM – 8.00 PM | Open All Days</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📞</span>7449188877 / 7449288877</div>
+      <div class="footer-contact-item"><span class="footer-contact-icon">📍</span>Salem, Tamil Nadu, India</div>
+    </div>
+  </div>
+  <div class="footer-copy"><p>© 2026 Skinis Clinic. All rights reserved. Made with ❤️ in Salem, Tamil Nadu.</p></div>
+</footer>
+
+<a href="https://wa.me/917449188877" target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Chat with us on WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.557 4.126 1.526 5.863L0 24l6.304-1.654A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.8 9.8 0 01-5.032-1.387l-.36-.214-3.742.981.999-3.648-.235-.374A9.818 9.818 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182c5.43 0 9.818 4.388 9.818 9.818 0 5.43-4.388 9.818-9.818 9.818z"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
